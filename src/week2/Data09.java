@@ -40,5 +40,11 @@ public class Data09 {
          * this keyword helps us to call method/constructor
          * this keyword helps us to understand difference between local variable and instance variable
          */
+
+        AccessModifierTest1_12 a2=new AccessModifierTest1_12();
+        System.out.println("I am the same package in a different class");
+        System.out.println(a2.id);//default
+        System.out.println(a2.name);//public
+        //I can´t access private information
     }
 }
