@@ -59,6 +59,7 @@ public class PatternDemoUsingNestedLoop08 {
         //1 2
         //1 2 3
         //1 2 3 4
+        //rows
         for(int r=1;r<=4;r++)
         {
             //columns
@@ -91,15 +92,18 @@ public class PatternDemoUsingNestedLoop08 {
         //2 3
         //4 5 6
         //7 8 9 10
-        /*for(int r=1;r<=r+1;r++)
+        int num=1;
+        for(int r=1;r<=4;r++)
         {
             //columns
             for (int c=1;c<=r;c++)
             {
-                System.out.print(c+" ");
+                //System.out.print(num+" ");
+                //num++;
+                System.out.print((num++)+" ");
             }
             //next row
             System.out.println();
-        }*/
+        }
     }
 }
