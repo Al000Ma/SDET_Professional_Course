@@ -1,0 +1,29 @@
+package week5_exceptionHandling;
+
+public class ThrowsKeyword04 {
+    public void m1() //throws ArithmeticException
+    {
+        System.out.println("M1 is calling!");
+        m2();
+    }
+    public void m2() //throws ArithmeticException
+    {
+        System.out.println("M2 is calling!");
+        m3();
+    }
+    public void m3() //throws ArithmeticException
+    {
+        try {
+            System.out.println(9/0);
+
+        }catch (ArithmeticException a) {
+            System.out.println("Enter valid number!");
+        }
+        System.out.println("M3 is calling!");
+    }
+
+    public static void main(String[] args) {
+        ThrowsKeyword04 t1=new ThrowsKeyword04();
+        t1.m1();
+    }
+}
